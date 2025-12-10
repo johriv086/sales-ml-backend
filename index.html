@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sales ML Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>Sales ML Dashboard</h1></header>
+  <main class="container">
+    <section class="card">
+      <h2>Upload CSV (local preview)</h2>
+      <input type="file" id="fileInput" accept=".csv" />
+      <p class="note">Uploading CSV is local-only.</p>
+    </section>
+
+    <section class="card">
+      <h2>Prediction</h2>
+      <div class="row"><input id="f1" placeholder="Feature 1 (number)"></div>
+      <div class="row"><input id="f2" placeholder="Feature 2 (number)"></div>
+      <div class="row"><input id="f3" placeholder="Feature 3 (number)"></div>
+      <button id="predictBtn">Predict (call backend)</button>
+      <p id="result"></p>
+    </section>
+
+    <section class="card">
+      <h2>Charts Preview</h2>
+      <div class="chart" id="chart1">Units Sold Distribution</div>
+      <div class="chart" id="chart2">Revenue by Region</div>
+    </section>
+  </main>
+  <footer><p>Set BACKEND_URL in script.js to your deployed API endpoint.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
